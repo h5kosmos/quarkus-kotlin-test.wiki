@@ -1,3 +1,3 @@
-Setup project
-Build project
-About
+* Setup project
+* Build project
+* About
